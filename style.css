@@ -1,0 +1,60 @@
+/* Project 4: To-Do List App styles */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+header {
+    background-color: #2f5d8a;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* Puts things side by side with space between them */
+.row {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+#task-input {
+    flex: 1;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Each task in the list */
+li {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Pushes the Delete button to the right */
+li span {
+    flex: 1;
+}
+
+/* Crossed-out text for finished tasks (added by JavaScript) */
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
